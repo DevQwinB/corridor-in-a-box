@@ -6,7 +6,7 @@ import {
   verifyReceiptFile,
   verifyReceiptHash,
   type ReceiptLookup,
-} from "../packages/cli/src/receipt";
+} from "../packages/cli/src/receipt-verify";
 import type { TomlKeyResolver } from "../packages/cli/src/keys";
 import { ok } from "@corridor/types";
 
